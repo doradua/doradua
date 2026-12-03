@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://doradua.github.io">
-    <img src="https://img.shields.io/badge/Visit%20my%20portfolio-3346ff?style=for-the-badge" alt="Visit my portfolio"/>
+    <img src="portfolio-banner.svg" alt="Visit my portfolio: doradua.github.io" width="480"/>
   </a>
 </p>
 
