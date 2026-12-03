@@ -1,3 +1,9 @@
+<p align="left">
+  <a href="https://doradua.github.io">
+    <img src="https://img.shields.io/badge/Visit%20my%20portfolio-3346ff?style=for-the-badge" alt="Visit my portfolio"/>
+  </a>
+</p>
+
 <h3 align="left">Languages and Tools:</h3>
 
 <h4>Frontend</h4>
