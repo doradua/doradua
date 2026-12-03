@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170" role="img" aria-label="Visit my portfolio: doradua.github.io">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .wig{transform-origin:84px 78px;animation:wig 2.6s ease-in-out infinite}
+    .bob{animation:bob 3s ease-in-out infinite}
+    .bob2{animation:bob 3s ease-in-out -1.5s infinite}
+    .arr{animation:nudge 1.4s ease-in-out infinite}
+    @keyframes wig{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(4deg) scale(1.06)}}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+  </style>
+
+  <!-- card -->
+  <rect x="14" y="16" width="572" height="140" rx="24" fill="#15131f"/>
+  <rect x="6" y="8" width="572" height="140" rx="24" fill="#ffd23f" stroke="#15131f" stroke-width="3"/>
+
+  <!-- D sticker -->
+  <g class="wig">
+    <rect x="53" y="47" width="64" height="64" rx="16" fill="#15131f"/>
+    <rect x="48" y="42" width="64" height="64" rx="16" fill="#3346ff" stroke="#15131f" stroke-width="3"/>
+    <text x="80" y="87" text-anchor="middle" class="t" font-size="34" font-weight="800" fill="#fff">D</text>
+    <circle cx="110" cy="44" r="10" fill="#ffd23f" stroke="#15131f" stroke-width="3"/>
+  </g>
+
+  <!-- words -->
+  <text x="144" y="72" class="t" font-size="28" font-weight="800" fill="#15131f">Visit my portfolio</text>
+  <text x="144" y="106" class="t" font-size="19" font-weight="600" fill="#3346ff">doradua.github.io</text>
+  <g class="arr">
+    <circle cx="336" cy="100" r="15" fill="#15131f"/>
+    <path d="M329 100h13m-5-6 6 6-6 6" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- little site frames -->
+  <g class="bob">
+    <g transform="rotate(-6 440 78)">
+      <rect x="400" y="34" width="92" height="76" rx="10" fill="#fff" stroke="#15131f" stroke-width="3"/>
+      <line x1="400" y1="50" x2="492" y2="50" stroke="#15131f" stroke-width="3"/>
+      <circle cx="411" cy="42" r="3" fill="#ff5a36"/><circle cx="421" cy="42" r="3" fill="#ffd23f" stroke="#15131f" stroke-width="1"/><circle cx="431" cy="42" r="3" fill="#5fd6b4"/>
+      <rect x="410" y="60" width="40" height="8" rx="4" fill="#15131f"/>
+      <circle cx="472" cy="82" r="14" fill="#ff5a36"/>
+      <rect x="410" y="76" width="28" height="6" rx="3" fill="#c9cdf5"/>
+    </g>
+  </g>
+  <g class="bob2">
+    <g transform="rotate(7 520 96)">
+      <rect x="494" y="56" width="52" height="84" rx="12" fill="#15131f"/>
+      <rect x="499" y="62" width="42" height="72" rx="8" fill="#fff"/>
+      <rect x="504" y="70" width="15" height="17" rx="3" fill="#3346ff"/>
+      <rect x="521" y="70" width="15" height="17" rx="3" fill="#5fd6b4"/>
+      <rect x="504" y="90" width="15" height="17" rx="3" fill="#ffd23f"/>
+      <rect x="521" y="90" width="15" height="17" rx="3" fill="#ff5a36"/>
+    </g>
+  </g>
+
+  <!-- sparkles -->
+  <path d="M384 122l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#ff5a36" stroke="#15131f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M556 26l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff" stroke="#15131f" stroke-width="2" stroke-linejoin="round"/>
+</svg>
